@@ -5,7 +5,7 @@ This repository contains a robust and dynamic **Stack** data structure implement
 ## 🚀 Features
 - **Dynamic Resizing**
 - **Memory Management:** Proper allocation and deallocation to prevent memory leaks.
-- **Core Operations:** Includes `push`, `pop`, `peek`, and `isEmpty`.
+- **Core Operations:** Includes `push`, `pop` and `peek`.
 
 ## 🛠️ Data Structure Visualization
 The stack follows the **LIFO** (Last-In-First-Out) principle.
